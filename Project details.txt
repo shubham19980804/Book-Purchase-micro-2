@@ -1,0 +1,13 @@
+
+>> this project is similar to boo addition project
+
+>> this project required rabbit mq runing and one db as per proerpties file in project
+
+>> use below save api from postman and then check queue mw is working or not.
+
+http://localhost:8083/api/purchasebooks
+
+{
+    "title": "the seret",
+    "price": "200"
+}

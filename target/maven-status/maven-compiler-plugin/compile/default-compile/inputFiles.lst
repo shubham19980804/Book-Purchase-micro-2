@@ -1,0 +1,7 @@
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\BookPurchaseMicro2Application.java
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\config\RabbitmqConfig.java
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\consumer\PurchBookConsumer.java
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\controller\BookpurchaseController.java
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\model\PurchaseBook.java
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\repository\PurchaseRepository.java
+D:\Project\new_workspace\Book-Purchase-micro-2\src\main\java\com\lib\service\PurchaseService.java

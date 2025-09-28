@@ -1,0 +1,7 @@
+com\lib\BookPurchaseMicro2Application.class
+com\lib\service\PurchaseService.class
+com\lib\model\PurchaseBook.class
+com\lib\controller\BookpurchaseController.class
+com\lib\repository\PurchaseRepository.class
+com\lib\config\RabbitmqConfig.class
+com\lib\consumer\PurchBookConsumer.class
